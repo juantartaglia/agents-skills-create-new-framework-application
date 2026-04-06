@@ -1,0 +1,7 @@
+name: create-new-framework-application
+version: 1.0.0
+description: Instructions for scaffolding and building new framework-based applications with consistent conventions.
+author: Juan Manuel Tartaglia
+license: MIT
+type: skill
+target: all
